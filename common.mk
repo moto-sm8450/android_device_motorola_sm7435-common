@@ -81,7 +81,8 @@ PRODUCT_PACKAGES += \
     libreverbaidl \
     libsoundtriggerhal.qti \
     libvisualizeraidl \
-    libvolumelistener
+    libvolumelistener \
+    qtiaudiohalvendorextn
 
 AUDIO_HAL_DIR := hardware/qcom-caf/sm8450-6.6/audio/primary-hal
 
