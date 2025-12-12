@@ -77,6 +77,8 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('libqti-perfd-client.so\n', ''),
     'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so': blob_fixup()
         .replace_needed('libaudioserviceexampleimpl.so', 'libaudioserviceexampleimpl_vendor.so'),
+    'vendor/lib64/libaudioserviceexampleimpl_vendor.so': blob_fixup()
+        .add_needed('libaudioutils_shim.so'),
     ('vendor/lib64/libdpps.so', 'vendor/lib64/libsnapdragoncolor-manager.so'): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()

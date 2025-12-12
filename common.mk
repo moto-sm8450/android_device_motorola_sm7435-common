@@ -68,6 +68,7 @@ PRODUCT_PACKAGES += \
     libaudiocorehal.default \
     libaudiocorehal.qti \
     libaudioeffecthal.qti \
+    libaudioutils_shim \
     libbatterylistener \
     libbundleaidl \
     libdownmixaidl \
