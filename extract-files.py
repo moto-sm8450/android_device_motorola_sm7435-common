@@ -40,6 +40,7 @@ lib_fixups: lib_fixups_user_type = {
         'vendor.qti.diaghal@1.0',
         'vendor.qti.hardware.dpmservice@1.0',
         'vendor.qti.hardware.dpmservice@1.1',
+        'vendor.qti.hardware.fm-V1-ndk',
         'vendor.qti.hardware.fm@1.0',
         'vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk',
         'vendor.qti.imsrtpservice@3.0',
