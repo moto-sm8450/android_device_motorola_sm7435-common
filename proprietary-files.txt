@@ -423,14 +423,16 @@ vendor/lib64/hw/vulkan.adreno.so
 vendor/bin/msm_irqbalance
 vendor/etc/msm_irqbalance.conf
 
-# Kernel
-vendor/bin/init.kernel.post_boot-parrot.sh
-vendor/bin/init.kernel.post_boot-ravelin.sh
-vendor/bin/init.kernel.post_boot.sh
-vendor/bin/init.qti.kernel.sh
-vendor/bin/init.qti.write.sh
-vendor/bin/vendor_modprobe.sh
-vendor/etc/init/hw/init.qti.kernel.rc
+# Kernel - from W1VAS36.62-22-16-1-18
+vendor/bin/init.kernel.post_boot-parrot.sh|205ecb6c45de17d7b74a11b4b10e79338af9051f
+vendor/bin/init.kernel.post_boot-ravelin.sh|9f4fd9ce849266141ac91d8cc9e15fdd9cb103c8
+vendor/bin/init.kernel.post_boot.sh|3c77e42f73e5f8111a43c193cfe97e561f27b2d0|0f3ddb56436ba9bc7ce81aa7536de5c97caec392
+vendor/bin/init.qti.kernel.sh|bca4cc7970615b38f233d253e0fdb994a36bc94d
+vendor/bin/init.qti.write.sh|23980bc0722eea97111cc1fe63ec17eeb1d978df
+vendor/bin/system_dlkm_modprobe.sh|21ec30926284577defb639ce512d9f5a1a0f72ac
+vendor/bin/vendor_modprobe.sh|a6d743f391f5512234529e928a8dc000da5ac267
+vendor/etc/init/hw/init.qti.kernel.rc|7cc8f57f0c94757fb1334be1917e7664d97e5117
+vendor/etc/init/hw/init.qti.kernel.target.rc|3d9f2a69b4cc4ac8a0119667b60f4953db1c4641
 
 # Keymaster
 vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
