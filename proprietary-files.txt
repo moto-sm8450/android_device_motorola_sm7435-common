@@ -636,6 +636,9 @@ system_ext/framework/qcrilhook.jar
 system_ext/priv-app/QtiTelephony/QtiTelephony.apk
 system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk
 
+# RIL - from W1VAS36.62-22-16-1-18
+vendor/lib64/libminkdescriptor.so|29051d50c80caa4e97184a6a9b4beecbfec2d5a2
+
 # RIL
 vendor/app/IWlanService/IWlanService.apk
 vendor/bin/hw/qcrilNrd
@@ -690,7 +693,6 @@ vendor/lib64/liblog_vendor.so
 vendor/lib64/liblqe.so
 vendor/lib64/libmdmcutback.so
 vendor/lib64/libmdmdetect.so
-vendor/lib64/libminkdescriptor.so
 vendor/lib64/libmotext_inf.so
 vendor/lib64/libnetmgr.so
 vendor/lib64/libnetmgr_common.so
