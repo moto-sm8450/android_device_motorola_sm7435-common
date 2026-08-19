@@ -312,6 +312,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     rfs_msm_mpss_readonly_vendor_fsg_symlink
 
+# RMNet
+$(call soong_config_set,rmnetctl,old_rmnet_data,true)
+
 # Sensors
 PRODUCT_PACKAGES += \
     sensors.dynamic_sensor_hal \
