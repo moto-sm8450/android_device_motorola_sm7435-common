@@ -42,6 +42,12 @@ vendor                                                  /vendor                e
 vendor_dlkm                                             /vendor_dlkm           erofs    ro                                 wait,slotselect,avb,logical,first_stage_mount
 system_dlkm                                             /system_dlkm           erofs    ro                                 wait,slotselect,avb,logical,first_stage_mount
 #odm                                                     /odm                   ext4    ro,barrier=1,discard                                 wait,slotselect,avb,logical,first_stage_mount
+/dev/block/by-name/boot                                 /boot                  emmc    defaults                                             slotselect,avb,first_stage_mount
+/dev/block/by-name/vendor_boot                          /vendor_boot           emmc    defaults                                             slotselect,avb,first_stage_mount
+/dev/block/by-name/dtbo                                 /dtbo                  emmc    defaults                                             slotselect,avb,first_stage_mount
+/dev/block/by-name/recovery                             /recovery              emmc    defaults                                             slotselect,avb,first_stage_mount
+/dev/block/by-name/vbmeta                               /vbmeta                emmc    defaults                                             slotselect,first_stage_mount
+/dev/block/by-name/vbmeta_system                        /vbmeta_system         emmc    defaults                                             slotselect,first_stage_mount
 /dev/block/by-name/metadata                             /metadata              ext4    noatime,nosuid,nodev,discard                         wait,check,formattable,first_stage_mount
 /dev/block/bootdevice/by-name/persist                   /mnt/vendor/persist    ext4    noatime,nosuid,nodev,barrier=1                       wait
 /dev/block/bootdevice/by-name/prodpersist               /mnt/product/persist   ext4    noatime,nosuid,nodev,barrier=1                       wait,formattable,nofail
