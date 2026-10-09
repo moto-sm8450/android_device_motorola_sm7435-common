@@ -74,6 +74,7 @@ BOARD_KERNEL_CMDLINE += \
     firmware_class.path=/vendor/firmware_mnt/image \
     log_buf_len=1M \
     printk.devkmsg=on \
+    scsi_mod.scan=sync \
     sysctl.kernel.firmware_config.force_sysfs_fallback=1
 BOARD_BOOTCONFIG += \
     androidboot.hardware=qcom \
