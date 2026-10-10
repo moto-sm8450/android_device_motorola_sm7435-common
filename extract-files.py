@@ -78,7 +78,12 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/lib64/hw/android.hardware.bluetooth.audio_sw.so': blob_fixup()
         .replace_needed('libaudioserviceexampleimpl.so', 'libaudioserviceexampleimpl_vendor.so'),
     'vendor/lib64/libaudioserviceexampleimpl_vendor.so': blob_fixup()
-        .add_needed('libaudioutils_shim.so'),
+        .add_needed('libaudioutils_shim.so')
+        .add_needed('libbluetooth_audio_session_aidl_shim.so')
+        .binary_regex_replace(
+            b'BluetoothAudioSession14GetAudioConfigEv',
+            b'BluetoothAudioSession14GetAudioConfV4Ev',
+        ),
     ('vendor/lib64/libdpps.so', 'vendor/lib64/libsnapdragoncolor-manager.so'): blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/lib64/libqcodec2_core.so': blob_fixup()

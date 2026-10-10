@@ -70,6 +70,7 @@ PRODUCT_PACKAGES += \
     libaudioeffecthal.qti \
     libaudioutils_shim \
     libbatterylistener \
+    libbluetooth_audio_session_aidl_shim \
     libbundleaidl \
     libdownmixaidl \
     libdynamicsprocessingaidl \
