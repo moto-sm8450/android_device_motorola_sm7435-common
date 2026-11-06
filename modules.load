@@ -159,7 +159,6 @@ snd-usb-audio-qmi.ko
 cfg80211.ko
 qrtr-smd.ko
 qrtr-mhi.ko
-qca_cld3_qca6750.ko
 icnss2.ko
 wlan_firmware_service.ko
 cnss_nl.ko
@@ -197,7 +196,6 @@ wcd938x_dlkm.ko
 wcd938x_slave_dlkm.ko
 wcd937x_dlkm.ko
 wcd937x_slave_dlkm.ko
-aw882xx_dlkm.ko
 hdmi_dlkm.ko
 qcedev-mod_dlkm.ko
 qcrypto-msm_dlkm.ko
@@ -242,7 +240,6 @@ wcd938x_dlkm.ko
 wcd938x_slave_dlkm.ko
 wcd937x_dlkm.ko
 wcd937x_slave_dlkm.ko
-aw882xx_dlkm.ko
 hdmi_dlkm.ko
 btpower.ko
 radio-i2c-rtc6226-qca.ko
@@ -267,7 +264,6 @@ frpc-adsprpc.ko
 msm_ext_display.ko
 sync_fence.ko
 msm-mmrm.ko
-stm_nfc_i2c.ko
 qcedev-mod_dlkm.ko
 qcrypto-msm_dlkm.ko
 qce50_dlkm.ko
@@ -286,20 +282,11 @@ mmi_info.ko
 bm_adsp_ulog.ko
 mmi_charger.ko
 mmi_relay.ko
-dio8015.ko
 sensors_class.ko
-sx937x_multi.ko
 touchscreen_mmi.ko
-goodix_brl_mmi.ko
 mmi_stow.ko
 qti_glink_charger.ko
-hall_pen.ko
 qpnp_adaptive_charge.ko
 mmi_sys_temp.ko
-nxp-nci.ko
-rbs_fod_mmi.ko
-goodix_fod_mmi.ko
 con_dfpar.ko
 msm_kgsl.ko
-redriver.ko
-ps5169.ko

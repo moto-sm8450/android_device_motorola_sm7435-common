@@ -251,7 +251,6 @@ smcinvoke_dlkm.ko
 qseecom_dlkm.ko
 redriver.ko
 ps5169.ko
-goodix_brl_mmi.ko
 mmi_annotate.ko
 mmi_info.ko
 mmi_relay.ko
