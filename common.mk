@@ -52,6 +52,8 @@ PRODUCT_PACKAGES_DEBUG += \
 
 # Audio
 PRODUCT_PACKAGES += \
+    android.hardware.audio.core-V2-ndk.vendor \
+    android.hardware.audio.core.sounddose-V2-ndk.vendor \
     android.hardware.bluetooth.audio-impl \
     audioadsprpcd \
     audiohalservice.qti \
