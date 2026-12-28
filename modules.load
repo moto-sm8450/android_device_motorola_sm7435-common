@@ -278,6 +278,8 @@ smcinvoke_dlkm.ko
 tz_log_dlkm.ko
 qseecom_dlkm.ko
 msm_video.ko
+redriver.ko
+ps5169.ko
 utags.ko
 mmi_annotate.ko
 mmi_info.ko
