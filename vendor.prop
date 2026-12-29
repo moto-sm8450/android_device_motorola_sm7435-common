@@ -156,6 +156,7 @@ vendor.display.disable_sdr_histogram=1
 vendor.display.disable_stc_dimming=1
 vendor.display.enable_async_powermode=1
 vendor.display.enable_async_vds_creation=0
+vendor.display.enable_brightness_drm_prop=1
 vendor.display.enable_display_extensions=1
 vendor.display.enable_dpps_dynamic_fps=1
 vendor.display.enable_early_wakeup=1
