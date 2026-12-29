@@ -108,6 +108,8 @@ on post-fs
     chmod 0664 /mnt/vendor/persist/factory/fti
     chown vendor_tcmd vendor_tcmd /mnt/vendor/persist/factory/byte
     chmod 0660 /mnt/vendor/persist/factory/byte
+    chown vendor_tcmd audio /mnt/vendor/persist/factory/audio/audio.cal
+    chmod 0640 /mnt/vendor/persist/factory/audio/audio.cal
     chmod 0660 /mnt/vendor/persist/wifi/wlan_mac.bin
     chown vendor_tcmd vendor_tcmd /mnt/vendor/persist/bt/bt_bdaddr
     chmod 0664 /mnt/vendor/persist/bt/bt_bdaddr
